@@ -101,7 +101,7 @@ House_Price_Prediction/
 Nathisha V
 
 LinkedIn:
-(Add your LinkedIn profile link)
+https://www.linkedin.com/in/nathisha-varatharaj-8457a6267/
 
 GitHub:
-(Add your GitHub profile link)
+https://github.com/Nathisha-v20/ML-House-Price-Prediction
